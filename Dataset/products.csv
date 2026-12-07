@@ -1,0 +1,13 @@
+id,product_name,category,price,stock
+1,Laptop,Electronics,950,25
+2,Desk Chair,Furniture,180,40
+3,Smartphone,Electronics,720,60
+4,Notebook,Stationery,,300
+5,Bookshelf,Furniture,240,15
+6,Headphones,,85,
+7,Monitor,Electronics,310,22
+8,Pen Set,Stationery,12,500
+9,Standing Desk,Furniture,560,8
+10,Backpack,Accessories,65,120
+11,Keyboard,Electronics,45,90
+12,Desk Lamp,Furniture,38,

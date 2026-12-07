@@ -1,0 +1,6 @@
+pyspark==4.3.0
+jupyter
+ipykernel
+nbformat
+nbconvert[webpdf]
+playwright
