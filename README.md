@@ -2,13 +2,7 @@
 
 Practice projects from class for **ST7082CEM Big Data Management and Data Visualisation**, built with PySpark and Jupyter.
 
-| Notebook | Topic |
-|---|---|
-| `Product_Inventory_Analysis.ipynb` | Data preprocessing with PySpark DataFrames on `Dataset/products.csv` (Tasks 0–15 + bonus), exports a PDF |
-| `RDD_and_DAG.ipynb` | RDDs, transformations/actions and the DAG |
-| `test.ipynb` | Spark session smoke test |
-
-Datasets are in `Dataset/` (`products.csv`, `employees.csv`, `sales_data.csv`).
+Datasets are in `Dataset/`
 
 ## Requirements
 
@@ -42,9 +36,6 @@ Open a notebook and use **Kernel → Restart & Run All**. The Spark UI link is p
 ## Output
 
 Running the notebooks writes to `output/` (git-ignored):
-
-- `output/products_cleaned/` – cleaned CSV written by Task 15
-- `output/Product_Inventory_Analysis.pdf` – PDF export of the executed notebook
 
 ## Troubleshooting
 
